@@ -56,19 +56,6 @@ export function Footer() {
             </h4>
             <ul className="mt-4 space-y-2 font-body text-sm text-white/70">
               <li>12220 E Riggs Road, Suite #104, Chandler, AZ 85249</li>
-              <li>
-                <a href="tel:+18449675247" className="hover:text-[#E8B923] transition-colors">
-                  844-967-5247
-                </a>
-              </li>
-              <li>
-                <a
-                  href="mailto:josh@contractorschoiceagency.com"
-                  className="hover:text-[#E8B923] transition-colors break-all"
-                >
-                  josh@contractorschoiceagency.com
-                </a>
-              </li>
               <li>Mon–Fri 8am–5pm MST</li>
             </ul>
           </div>

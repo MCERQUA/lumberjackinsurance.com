@@ -4,17 +4,17 @@ import { Navbar } from "@/components/sections/Navbar";
 import { Footer } from "@/components/sections/Footer";
 import { FadeIn } from "@/components/animations/FadeIn";
 import { SITE } from "@/lib/site";
-import { Phone, ArrowRight, ShieldCheck } from "lucide-react";
+import { ArrowRight, ShieldCheck } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "File a Claim — Fast Local Claims Help",
   description:
-    "Need to file an insurance claim in Flagstaff or Northern Arizona? Call your local Lumberjack Insurance agent for fast, friendly help with home, auto, business, landlord, and renters claims — a real person who walks you through every step.",
+    "Need to file an insurance claim in Flagstaff or Northern Arizona? Contact your local Lumberjack Insurance agent for fast, friendly help with home, auto, business, landlord, and renters claims — a real person who walks you through every step.",
   alternates: { canonical: `${SITE.url}/claims` },
   openGraph: {
     title: "File a Claim | Lumberjack Insurance",
     description:
-      "Fast, friendly local claims help for Flagstaff & Northern Arizona — home, auto, business, landlord, and renters. Call a real local agent.",
+      "Fast, friendly local claims help for Flagstaff & Northern Arizona — home, auto, business, landlord, and renters. Talk to a real local agent.",
     url: `${SITE.url}/claims`,
   },
 };
@@ -24,7 +24,7 @@ const STEPS = [
     num: "01",
     title: "CALL US FIRST",
     description:
-      "Reach your local Lumberjack agent at 844-967-5247. Tell us what happened — we'll start your claim right away and tell you exactly what's covered.",
+      "Reach your local Lumberjack agent through our contact page. Tell us what happened — we'll start your claim right away and tell you exactly what's covered.",
   },
   {
     num: "02",
@@ -70,15 +70,11 @@ export default function ClaimsPage() {
               </h1>
               <p className="mt-5 text-lg text-white/80 max-w-2xl mx-auto">
                 When something goes wrong, you want a real local person on your side — not a 1-800
-                maze. Call your Lumberjack Insurance agent and we&apos;ll get your claim moving fast,
+                maze. Contact your Lumberjack Insurance agent and we&apos;ll get your claim moving fast,
                 explain what&apos;s covered, and stay with you until you&apos;re back to normal.
               </p>
               <div className="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
-                <a href={SITE.phoneHref} className="btn-primary">
-                  <Phone className="h-5 w-5" />
-                  Call {SITE.phone}
-                </a>
-                <Link href="/contact" className="btn-secondary">
+                <Link href="/contact" className="btn-primary">
                   Contact Us
                 </Link>
               </div>
@@ -94,7 +90,7 @@ export default function ClaimsPage() {
                 How to File a Claim
               </h2>
               <p className="mt-3 text-center text-[#6B7280] max-w-2xl mx-auto">
-                Three simple steps — and a local agent who actually picks up the phone.
+                Three simple steps — and a local agent who actually responds fast.
               </p>
             </FadeIn>
 
@@ -132,14 +128,10 @@ export default function ClaimsPage() {
                   Need to File a Claim Now?
                 </h2>
                 <p className="mt-3 text-white/80 max-w-xl mx-auto">
-                  Call us and a real local agent will start your claim and walk you through every step.
+                  Reach out and a real local agent will start your claim and walk you through every step.
                   Friendly, fast, hometown claims help for Flagstaff &amp; Northern Arizona.
                 </p>
                 <div className="mt-7 flex flex-col sm:flex-row gap-3 justify-center">
-                  <a href={SITE.phoneHref} className="btn-primary">
-                    <Phone className="h-5 w-5" />
-                    {SITE.phone}
-                  </a>
                   <Link href="/contact" className="btn-secondary">
                     Send Us a Message
                     <ArrowRight className="h-5 w-5" />

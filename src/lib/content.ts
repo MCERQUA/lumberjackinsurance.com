@@ -55,7 +55,7 @@ export const SERVICE_DETAIL: Record<string, ServiceDetail> = {
       },
       {
         title: "A Real Person, Same Number",
-        body: "Call 844-967-5247 and you reach people who handle Northern Arizona homes every day — at quote time, at renewal, and when you have a claim. We walk you through coverage in plain English and stay in your corner when it matters most. No phone-tree roulette, no being handed off across three states.",
+        body: "Request a quote and you reach people who handle Northern Arizona homes every day — at quote time, at renewal, and when you have a claim. We walk you through coverage in plain English and stay in your corner when it matters most. No phone-tree roulette, no being handed off across three states.",
       },
     ],
     faqs: [
@@ -94,7 +94,7 @@ export const SERVICE_DETAIL: Record<string, ServiceDetail> = {
 
   "auto-insurance": {
     heroBlurb:
-      "Driving in Flagstaff means mountain grades, surprise spring snow on the way up Highway 89, and a stretch of I-17 down to Phoenix where the weather can flip three times in an hour. Lumberjack Insurance is your local Flagstaff agency, built for the everyday driver who deals with black ice, monsoon flash floods, and the occasional elk stepping onto the road at dusk. As an independent agent we shop multiple carriers to find you the right coverage at the right price — and we are a phone call away at 844-967-5247 when you need us.",
+      "Driving in Flagstaff means mountain grades, surprise spring snow on the way up Highway 89, and a stretch of I-17 down to Phoenix where the weather can flip three times in an hour. Lumberjack Insurance is your local Flagstaff agency, built for the everyday driver who deals with black ice, monsoon flash floods, and the occasional elk stepping onto the road at dusk. As an independent agent we shop multiple carriers to find you the right coverage at the right price — and we are just a quote request away when you need us.",
     whatsCovered: [
       "Liability coverage (bodily injury & property damage) that meets — and exceeds — Arizona's 25/50/15 minimums",
       "Collision coverage for fender-benders, spin-outs on icy switchbacks, and at-fault accidents",
@@ -122,7 +122,7 @@ export const SERVICE_DETAIL: Record<string, ServiceDetail> = {
       },
       {
         title: "Local and Reachable",
-        body: "We live and drive the same Flagstaff roads you do, so we understand mountain winters, elk season, and monsoon flooding firsthand. You get a real person who answers the phone at 844-967-5247 — not a call center reading from a script.",
+        body: "We live and drive the same Flagstaff roads you do, so we understand mountain winters, elk season, and monsoon flooding firsthand. You get a real local person who knows your policy — not a call center reading from a script.",
       },
       {
         title: "Coverage Built for Up Here",
@@ -148,7 +148,7 @@ export const SERVICE_DETAIL: Record<string, ServiceDetail> = {
       },
       {
         q: "Why use a local independent agent instead of buying online?",
-        a: "An online quote shops one company; we shop several to find your best rate and the right coverage for mountain-town driving. We also catch the gaps a website misses — like under-buying uninsured-motorist coverage or skipping gap insurance on a financed car. And when you have a claim, you call a local person at 844-967-5247 who already knows your policy.",
+        a: "An online quote shops one company; we shop several to find your best rate and the right coverage for mountain-town driving. We also catch the gaps a website misses — like under-buying uninsured-motorist coverage or skipping gap insurance on a financed car. And when you have a claim, you work with a local person who already knows your policy.",
       },
     ],
     deepDive: [
@@ -165,7 +165,7 @@ export const SERVICE_DETAIL: Record<string, ServiceDetail> = {
 
   "business-insurance": {
     heroBlurb:
-      "Running a small business in Flagstaff means owning your block on a snowy January morning and a packed July afternoon all in the same year. Lumberjack Insurance is your local, independent agency built for the shops, cafes, trades, and tourism outfits that make downtown and the NAU area run. We shop the carriers for you and right-size a policy to your storefront, your season, and your budget. Real coverage, plain talk, one phone call away at 844-967-5247.",
+      "Running a small business in Flagstaff means owning your block on a snowy January morning and a packed July afternoon all in the same year. Lumberjack Insurance is your local, independent agency built for the shops, cafes, trades, and tourism outfits that make downtown and the NAU area run. We shop the carriers for you and right-size a policy to your storefront, your season, and your budget. Real coverage, plain talk, one quote request away.",
     whatsCovered: [
       "Business Owners Policy (BOP) bundling your commercial property and general liability into one right-sized, cost-effective package",
       "General liability for third-party slip-and-fall claims — including the icy-sidewalk and packed-snow falls that come with a Flagstaff winter",
@@ -236,7 +236,7 @@ export const SERVICE_DETAIL: Record<string, ServiceDetail> = {
 
   "landlord-insurance": {
     heroBlurb:
-      "Owning a rental in Flagstaff means working with NAU students one semester and Grand Canyon-bound vacationers the next — and weather that swings from monsoon to four feet of Snowbowl powder. Lumberjack Insurance is your local independent agent for landlord and rental-dwelling coverage built around how property actually gets rented up here. We match the right dwelling policy to your single-family rental, multi-family building, or short-term Airbnb, then make sure the rent keeps flowing even when a unit goes dark after a fire, burst pipe, or snow-load claim. One call to 844-967-5247 and you talk to a neighbor, not a call center.",
+      "Owning a rental in Flagstaff means working with NAU students one semester and Grand Canyon-bound vacationers the next — and weather that swings from monsoon to four feet of Snowbowl powder. Lumberjack Insurance is your local independent agent for landlord and rental-dwelling coverage built around how property actually gets rented up here. We match the right dwelling policy to your single-family rental, multi-family building, or short-term Airbnb, then make sure the rent keeps flowing even when a unit goes dark after a fire, burst pipe, or snow-load claim. Request a quote and you talk to a neighbor, not a call center.",
     whatsCovered: [
       "Dwelling and structure coverage on a replacement-cost basis, so a damaged rental gets rebuilt to today's Flagstaff construction costs — not a depreciated check",
       "Landlord liability / premises liability for tenant or guest injuries on your property, including the classic icy-step or unshoveled-walkway slip-and-fall in winter",
@@ -260,7 +260,7 @@ export const SERVICE_DETAIL: Record<string, ServiceDetail> = {
     whyCca: [
       {
         title: "Local, not a 1-800 script",
-        body: "We live and work in Northern Arizona, so we know what a Flagstaff winter, monsoon season, and wildfire risk actually do to a rental property. You reach a real local agent at 844-967-5247 who has walked properties just like yours. That means coverage advice grounded in this market, not a generic national template.",
+        body: "We live and work in Northern Arizona, so we know what a Flagstaff winter, monsoon season, and wildfire risk actually do to a rental property. You reach a real local agent who has walked properties just like yours. That means coverage advice grounded in this market, not a generic national template.",
       },
       {
         title: "Independent — we shop for you",
@@ -407,7 +407,7 @@ export const WHY_CHOOSE = [
     icon: HeartPulse,
     title: "Real people, real service",
     description:
-      "Call 844-967-5247 and reach a person who knows your name and your policy — at quote time, at renewal, and when you have a claim. No phone-tree roulette, no being handed across three states.",
+      "Request a quote and reach a person who knows your name and your policy — at quote time, at renewal, and when you have a claim. No phone-tree roulette, no being handed across three states.",
   },
   {
     icon: Timer,
@@ -457,7 +457,7 @@ export const HOME_FAQS = [
   },
   {
     q: "Are you a local Flagstaff agency?",
-    a: "Yes. We proudly serve Flagstaff and Northern Arizona, so we understand the real risks up here — wildfire in the ponderosa forest, heavy winter snow loads, monsoon storms, elk on the roads, and the tourism swings that drive local business. When you call 844-967-5247, you reach real people who know this community.",
+    a: "Yes. We proudly serve Flagstaff and Northern Arizona, so we understand the real risks up here — wildfire in the ponderosa forest, heavy winter snow loads, monsoon storms, elk on the roads, and the tourism swings that drive local business. When you reach out, you reach real people who know this community.",
   },
   {
     q: "How does an independent agency save me money?",
@@ -473,7 +473,7 @@ export const HOME_FAQS = [
   },
   {
     q: "How fast can I get a quote?",
-    a: "Fast. Tell us what you need and we'll come back with real options quickly — often same day — and we can usually bind coverage and send proof to your lender or landlord right away. Call 844-967-5247 or request a quote online to get started.",
+    a: "Fast. Tell us what you need and we'll come back with real options quickly — often same day — and we can usually bind coverage and send proof to your lender or landlord right away. Request a quote online to get started.",
   },
 ];
 
@@ -497,6 +497,6 @@ export const ABOUT_POINTS = [
   {
     icon: HeartPulse,
     title: "Real people, hometown service",
-    body: "Call 844-967-5247 and you'll reach someone who knows your name and your policy — at quote time, at renewal, and when you need to file a claim. That's the difference between an 800-number and a hometown agent.",
+    body: "Request a quote and you'll reach someone who knows your name and your policy — at quote time, at renewal, and when you need to file a claim. That's the difference between an 800-number and a hometown agent.",
   },
 ];

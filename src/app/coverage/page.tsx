@@ -146,7 +146,7 @@ export default function CoveragePage() {
 
         <CTABand
           title="Live in the Flagstaff area?"
-          description="Let's protect your home, car, and business — talk to a local agent who knows the mountain. Call 844-967-5247."
+          description="Let's protect your home, car, and business — talk to a local agent who knows the mountain."
         />
       </main>
       <Footer />

@@ -1,9 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight, Phone } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { FadeIn } from "@/components/animations/FadeIn";
-import { SITE } from "@/lib/site";
 
 interface CTABandProps {
   title?: string;
@@ -28,10 +27,6 @@ export function CTABand({
                 Get a Free Quote
                 <ArrowRight className="h-5 w-5" />
               </Link>
-              <a href={SITE.phoneHref} className="btn-secondary">
-                <Phone className="h-5 w-5" />
-                {SITE.phone}
-              </a>
             </div>
           </div>
         </FadeIn>

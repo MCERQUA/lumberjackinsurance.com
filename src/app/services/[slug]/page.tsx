@@ -93,7 +93,6 @@ export default async function ServiceDetailPage({ params }: Props) {
       "@type": "InsuranceAgency",
       name: SITE.name,
       url: SITE.url,
-      telephone: "+18449675247",
       areaServed: { "@type": "City", name: "Flagstaff, Arizona" },
     },
     serviceType: service.title,
@@ -147,9 +146,6 @@ export default async function ServiceDetailPage({ params }: Props) {
                     Get a quote
                     <ArrowRight className="h-5 w-5" />
                   </Link>
-                  <a href={SITE.phoneHref} className="btn-secondary">
-                    Call {SITE.phone}
-                  </a>
                 </div>
               </FadeIn>
 
@@ -267,12 +263,6 @@ export default async function ServiceDetailPage({ params }: Props) {
                     </p>
                     <div className="mt-5 flex flex-col sm:flex-row gap-3">
                       <Link href="/quote" className="btn-accent">Get a quote</Link>
-                      <a
-                        href={SITE.phoneHref}
-                        className="btn-secondary !bg-white/10 !text-white !border-white/25 hover:!bg-white/20"
-                      >
-                        {SITE.phone}
-                      </a>
                     </div>
                   </div>
                 </div>

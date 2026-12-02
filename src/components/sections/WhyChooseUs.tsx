@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Check, Phone } from "lucide-react";
+import { Check } from "lucide-react";
 import { FadeIn } from "@/components/animations/FadeIn";
 import { AeoFields } from "@/components/AeoFields";
 
@@ -99,13 +99,12 @@ export function WhyChooseUs() {
 
         <div className="mt-6">
           <p className="font-body text-sm text-white/80">Prefer to talk to someone?</p>
-          <a
-            href="tel:+18449675247"
+          <Link
+            href="/quote"
             className="mt-2 inline-flex items-center gap-2 font-display font-bold text-white text-lg hover:text-[#E8B923] transition"
           >
-            <Phone className="h-5 w-5 text-[#E8B923]" />
-            844-967-5247
-          </a>
+            Get a Free Quote
+          </Link>
         </div>
       </FadeIn>
 

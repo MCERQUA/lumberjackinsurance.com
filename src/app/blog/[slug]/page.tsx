@@ -122,9 +122,6 @@ export default async function BlogPostPage({ params }: Props) {
                 </p>
                 <div className="mt-5 flex flex-col sm:flex-row gap-3">
                   <Link href="/quote" className="btn-primary">Get a quote</Link>
-                  <a href={SITE.phoneHref} className="btn-secondary">
-                    {SITE.phone}
-                  </a>
                 </div>
               </div>
             </FadeIn>

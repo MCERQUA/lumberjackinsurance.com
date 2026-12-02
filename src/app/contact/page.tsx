@@ -2,14 +2,14 @@ import type { Metadata } from "next";
 import { Navbar } from "@/components/sections/Navbar";
 import { Footer } from "@/components/sections/Footer";
 import { FadeIn } from "@/components/animations/FadeIn";
-import { ArrowRight, Phone, Mail, MapPin, Clock } from "lucide-react";
+import { ArrowRight, MapPin, Clock } from "lucide-react";
 import { SITE } from "@/lib/site";
 import { AeoFields } from "@/components/AeoFields";
 
 export const metadata: Metadata = {
   title: "Contact — Local Flagstaff Insurance Agents",
   description:
-    "Talk to a real, local Flagstaff insurance agent about home, auto, business, landlord, or renters coverage. Call 844-967-5247 or send a note — serving Flagstaff & all of Northern Arizona.",
+    "Talk to a real, local Flagstaff insurance agent about home, auto, business, landlord, or renters coverage. Send a note — serving Flagstaff & all of Northern Arizona.",
   alternates: { canonical: `${SITE.url}/contact` },
   openGraph: {
     title: "Contact Lumberjack Insurance | Flagstaff, Arizona",
@@ -40,33 +40,14 @@ export default function ContactPage() {
                 <span className="text-[#E8B923]">local Flagstaff agent</span>
               </h1>
               <p className="mt-5 text-lg text-white/80 leading-relaxed">
-                Questions about your home, car, business, rental, or a renters policy? Call us —
-                usually answered live by a real person here in Northern Arizona. Or send a note and
-                we&apos;ll get back to you the same business day.
+                Questions about your home, car, business, rental, or a renters policy? Send us a note —
+                a real person here in Northern Arizona will get back to you the same business day.
               </p>
             </FadeIn>
 
             <div className="grid lg:grid-cols-5 gap-8">
               {/* Contact info column */}
               <FadeIn direction="right" className="lg:col-span-2 space-y-4">
-                <a
-                  href={SITE.phoneHref}
-                  className="block p-6 rounded-3xl bg-[#2C180C] text-white shadow-card hover:shadow-lift transition-all"
-                >
-                  <Phone className="h-7 w-7 text-[#E8B923] mb-3" />
-                  <p className="text-xs uppercase tracking-wider text-white/70 mb-1">Call or text</p>
-                  <p className="font-display font-bold text-2xl">{SITE.phone}</p>
-                  <p className="text-sm text-white/75 mt-1">Serving Flagstaff &amp; Northern Arizona</p>
-                </a>
-
-                <a
-                  href={`mailto:${SITE.email}`}
-                  className="block p-6 rounded-3xl bg-white border border-gray-200 shadow-card hover:border-[#E8B923] hover:shadow-lift transition-all"
-                >
-                  <Mail className="h-7 w-7 text-[#E8B923] mb-3" />
-                  <p className="text-xs uppercase tracking-wider text-[#2C180C]/60 mb-1">Email</p>
-                  <p className="font-body font-semibold text-[#2C180C] break-all">{SITE.email}</p>
-                </a>
 
                 <div className="p-6 rounded-3xl bg-white border border-gray-200 shadow-card">
                   <MapPin className="h-7 w-7 text-[#E8B923] mb-3" />

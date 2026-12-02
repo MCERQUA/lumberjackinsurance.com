@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Navbar } from "@/components/sections/Navbar";
 import { Footer } from "@/components/sections/Footer";
 import { FadeIn } from "@/components/animations/FadeIn";
@@ -107,7 +108,7 @@ export default function TermsPage() {
                   Contractors Choice Agency<br />
                   {SITE.address.street}<br />
                   {SITE.address.city}, {SITE.address.state} {SITE.address.zip}<br />
-                  Phone: {SITE.phone} · Email: {SITE.email}
+                  Questions? Reach us through our <Link href="/contact">contact page</Link>.
                 </p>
               </div>
             </FadeIn>

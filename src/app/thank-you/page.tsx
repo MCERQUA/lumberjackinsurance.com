@@ -4,7 +4,7 @@ import { Navbar } from "@/components/sections/Navbar";
 import { Footer } from "@/components/sections/Footer";
 import { FadeIn } from "@/components/animations/FadeIn";
 import { SITE } from "@/lib/site";
-import { CheckCircle, ArrowRight, Phone } from "lucide-react";
+import { CheckCircle, ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Thank You — We Got Your Request",
@@ -41,10 +41,6 @@ export default function ThankYouPage() {
                     Back to Home
                     <ArrowRight className="h-5 w-5" />
                   </Link>
-                  <a href={SITE.phoneHref} className="btn-outline-navy">
-                    <Phone className="h-5 w-5" />
-                    Call {SITE.phone}
-                  </a>
                 </div>
               </div>
             </FadeIn>

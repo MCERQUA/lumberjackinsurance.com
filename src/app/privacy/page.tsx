@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Navbar } from "@/components/sections/Navbar";
 import { Footer } from "@/components/sections/Footer";
 import { FadeIn } from "@/components/animations/FadeIn";
@@ -91,7 +92,7 @@ export default function PrivacyPage() {
                 <p>
                   Depending on your state of residence, you may have rights to access, correct, or
                   request deletion of your personal information. To exercise any of these rights,
-                  contact us at {SITE.email} or {SITE.phone}.
+                  contact us through our <Link href="/contact">contact page</Link>.
                 </p>
 
                 <h2>Contact</h2>
@@ -99,7 +100,7 @@ export default function PrivacyPage() {
                   Contractors Choice Agency<br />
                   {SITE.address.street}<br />
                   {SITE.address.city}, {SITE.address.state} {SITE.address.zip}<br />
-                  Phone: {SITE.phone} · Email: {SITE.email}
+                  Questions? Reach us through our <Link href="/contact">contact page</Link>.
                 </p>
 
                 <p className="text-sm text-gray-500 mt-8">

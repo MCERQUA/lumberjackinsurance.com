@@ -11,11 +11,6 @@ export const SITE = {
   tagline: "Flagstaff's Hometown Insurance",
   description:
     "Personal and business insurance for Flagstaff & Northern Arizona — home, auto, business, landlord, and renters. Local licensed agents who shop multiple carriers to protect your mountain-town life. Proudly serving Flagstaff and the surrounding high country.",
-  phone: "844-967-5247",
-  phoneAlt: "855-336-7189",
-  phoneHref: "tel:+18449675247",
-  phoneAltHref: "tel:+18553367189",
-  email: "josh@contractorschoiceagency.com",
   founded: 2005,
   npn: "8608479",
   address: {

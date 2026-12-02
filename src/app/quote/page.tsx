@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Navbar } from "@/components/sections/Navbar";
 import { Footer } from "@/components/sections/Footer";
 import { FadeIn } from "@/components/animations/FadeIn";
-import { CheckCircle, Shield, ArrowRight, Phone } from "lucide-react";
+import { CheckCircle, Shield, ArrowRight } from "lucide-react";
 import { SITE } from "@/lib/site";
 import { AeoFields } from "@/components/AeoFields";
 import BusinessQuoteExtra from "@/components/BusinessQuoteExtra";
@@ -10,7 +10,7 @@ import BusinessQuoteExtra from "@/components/BusinessQuoteExtra";
 export const metadata: Metadata = {
   title: "Get a Free Quote — Flagstaff Home, Auto & Business Insurance",
   description:
-    "Get a free local insurance quote for your Flagstaff or Northern Arizona home, car, business, rental property, or apartment. A real local agent — no out-of-state call center. Call 844-967-5247.",
+    "Get a free local insurance quote for your Flagstaff or Northern Arizona home, car, business, rental property, or apartment. A real local agent — no out-of-state call center.",
   alternates: { canonical: `${SITE.url}/quote` },
   openGraph: {
     title: "Get a Free Quote | Lumberjack Insurance — Flagstaff, AZ",
@@ -114,18 +114,6 @@ export default function QuotePage() {
                     </div>
                   </div>
                 ))}
-
-                <div className="p-5 rounded-sm text-center bg-[#2C180C] text-white">
-                  <p className="text-xs font-bold uppercase tracking-wider text-[#E8B923] mb-2">Prefer to call?</p>
-                  <a
-                    href={SITE.phoneHref}
-                    className="flex items-center justify-center gap-2 text-white font-display font-semibold text-lg hover:text-[#E8B923] transition-colors"
-                  >
-                    <Phone className="w-5 h-5" />
-                    {SITE.phone}
-                  </a>
-                  <p className="text-xs text-white/75 mt-1">{SITE.hours}</p>
-                </div>
               </FadeIn>
 
               {/* Form — native Netlify Forms submission (no JS fetch) */}
